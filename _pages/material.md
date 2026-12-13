@@ -2,16 +2,6 @@
 title: Material
 ---
 
-## セミナー資料
-{: #seminar}
-
-準備中
-
-### 2019年度
-
-- aaaaa
-- bbbbb
-
 ## ポスター
 {: #poster}
 

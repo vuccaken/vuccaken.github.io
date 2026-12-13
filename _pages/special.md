@@ -3,7 +3,7 @@ title: Special
 rp2017xy: https://vuccaken.github.io/rp2017xy/
 ---
 
-## 特設ベージ
+## 特設ページ
 
 ### 学園祭
 
