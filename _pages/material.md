@@ -42,10 +42,6 @@ title: Material
   - [2024年度初版](https://drive.google.com/file/d/12yXhTjig22_y-rQ0ttFPgbic-YN02MME/view?usp=sharing){:target="_blank"}
 
 
-- 2023年度
-  - [2023年度](){:target="_blank"}
-
-
 - 2022年度
   - [2022年度](https://drive.google.com/file/d/1Fz8N3hF46GjEdarFyU5bsZwby1jyrYmb/view?usp=sharing){:target="_blank"}
 

@@ -21,22 +21,18 @@ title: Link
 - [Twitter](https://twitter.com/vuccaken){:target="_blank"}
 - [YouTube](https://www.youtube.com/channel/UCKO7a5YVCnFAquUzLKeIrMg){:target="_blank"}
 - [@wiki](https://w.atwiki.jp/vuccaken/){:target="_blank"}
-- [(旧)物理科学研究会HP (2001~2008)](http://www.geocities.co.jp/CollegeLife-Club/9131/){:target="_blank"}
-  - [GitHub Pages 移行版](https://vuccaken.github.io/ritssnp/){:target="_blank"}
+- [(旧)物理科学研究会HP (2001~2008)](https://vuccaken.github.io/ritssnp/){:target="_blank"}
 - [(旧)物理科学研究会HP (2009~2013)](http://vuccaken.web.fc2.com){:target="_blank"}
 - [(旧)物理科学研究会HP (2014~2016)](http://ritsmeibuturikagaku2014.web.fc2.com/index.html){:target="_blank"}
-- [(旧)物理科学研究会HP (2017~2019)](http://rp2017xy.starfree.jp){:target="_blank"}
-  - [GitHub Pages 移行版](http://vuccaken.github.io/rp2017xy/){:target="_blank"}
+- [(旧)物理科学研究会HP (2017~2019)](http://vuccaken.github.io/rp2017xy/){:target="_blank"}
 
 
 ## 会員向けリンク
 {: #for-members}
 
 ### 大学
-- [manaba+R](https://ct.ritsumei.ac.jp/ct/home){:target="_blank"}
-- [English Expeditions](https://www.ee.ritsumei.ac.jp/index.htm){:target="_blank"}
+- [moodle+R](https://lms.ritsumei.ac.jp/my/){:target="_blank"}
 - [休講連絡](http://www.ritsumei.ac.jp/academic-affairs/status/){:target="_blank"}
-- [2021年度授業時間](http://www.ritsumei.ac.jp/pathways-future/course/calendar.html/){:target="_blank"}
 - [立命館大学図書館](http://www.ritsumei.ac.jp/lib/){:target="_blank"}
   - [RUNNERS](https://runners.ritsumei.ac.jp/opac/odr_stat/?lang=0){:target="_blank"}
   - [開館日程](http://www.ritsumei.ac.jp/lib/a03/010/){:target="_blank"}
@@ -49,8 +45,6 @@ title: Link
 - [Google Drive](https://drive.google.com/drive/u/1/my-drive){:target="_blank"}
 - [Slack](https://r-physics.slack.com){:target="_blank"}
 - [Amazon](https://www.amazon.co.jp){:target="_blank"}
-- [宮内庁](https://www.kunaicho.go.jp){:target="_blank"}
-- [河野太郎公式サイト](https://www.taro.org){:target="_blank"}
 - [Apple](https://www.apple.com/jp/){:target="_blank"}
 - [雀魂 -じゃんたま-](https://game.mahjongsoul.com){:target="_blank"}
 - [DeepL翻訳](https://www.deepl.com/translator){:target="_blank"}
@@ -67,25 +61,6 @@ title: Link
 - [Liquid template language](https://shopify.github.io/liquid/){:target="_blank"}
 - まにゅある
   - [このサイトのテンプレ]({{ 'template' | relative_url }})
-
-
-## 一部会員向けリンク
-{: #anime}
-
-{% for item in site.data.anime %}
-<h4>{{ item.season }}</h4>
-{% if item.links %}
-<ul>
-  {% for anime in item.links %}
-  <li><a href="{{ anime[1] }}" target="_blank">{{ anime[0] }}</a></li>
-  {% endfor %}
-</ul>
-{% else %}
-<ul>
-  <li>調査中</li>
-</ul>
-{% endif %}
-{% endfor %}
 
 
 ## 全国民向けリンク
