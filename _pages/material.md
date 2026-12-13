@@ -35,8 +35,7 @@ title: Material
 ### 2020年代
 
 - 2026年度
-  - [摂理 Ⅲ 表紙](/assets/pdf/setsuri2026-cover.pdf){:target="_blank"}
-  - [摂理 Ⅲ 本文](/assets/pdf/setsuri2026.pdf){:target="_blank"}
+  - [摂理 Ⅲ](/assets/pdf/setsuri2026.pdf){:target="_blank"}
 
 
 - 2024年度
