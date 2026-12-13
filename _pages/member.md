@@ -2,12 +2,18 @@
 title: Member
 ---
 
-## 会員構成（{{ site.data.members.current-year }}年度）
+## 会員構成（2026年度）
 {: #hierarchy}
 
 新規入会はいつでも大歓迎です！！
 
-{% include pages/member-hierarchy.html isOB=false %}
+| 学年 | 人数 |
+| :---: | ---: |
+| 1回生 | 8名 |
+| 2回生 | 8名 |
+| 3回生 | 16名 |
+| 4回生以上（院生を含む） | 9名 |
+| 合計 | 41名 |
 
 
 ## 会員リスト
