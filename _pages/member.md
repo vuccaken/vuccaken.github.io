@@ -16,14 +16,6 @@ title: Member
 | 合計 | 41名 |
 
 
-## 会員リスト
-{: #list}
-
-個性豊かで愉快な仲間たちのプロフィールです。
-
-{% include pages/member-list.html isOB=false %}
-
-
 ## 名誉会員（OB）
 {: #OB}
 
