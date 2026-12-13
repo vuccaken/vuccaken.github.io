@@ -1,4 +1,5 @@
 ---
+published: false
 name: 藤木
 admissions:
   bachelor:

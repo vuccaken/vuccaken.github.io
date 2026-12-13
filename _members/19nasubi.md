@@ -1,4 +1,5 @@
 ---
+published: false
 name: なすび
 admissions:
   bachelor:
