@@ -39,7 +39,7 @@ title: Material
 
 
 - 2025年度
-  - [摂理](/assets/pdf/setsuri2025.pdf){:target="_blank"}
+  - [摂理 Ⅱ](/assets/pdf/setsuri2025.pdf){:target="_blank"}
 
 
 - 2024年度
