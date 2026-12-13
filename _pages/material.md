@@ -38,6 +38,10 @@ title: Material
   - [摂理 Ⅲ](/assets/pdf/setsuri2026.pdf){:target="_blank"}
 
 
+- 2025年度
+  - [摂理](/assets/pdf/setsuri2025.pdf){:target="_blank"}
+
+
 - 2024年度
   - [2024年度初版](https://drive.google.com/file/d/12yXhTjig22_y-rQ0ttFPgbic-YN02MME/view?usp=sharing){:target="_blank"}
 
